@@ -44,6 +44,7 @@ namespace Bcsapi\Reflectors;
                      $ListOfTypes[140] = 'CourseType::RESOURCES';  // RESOURCES
                      $ListOfTypes[141] = 'CourseType::COTTAGE';  // Cottage
                      $ListOfTypes[142] = 'CourseType::KITCHEN';  // Kitchen
+                     $ListOfTypes[143] = 'CourseType::COURSE_SESSION';  // Course Session
                      $ListOfTypes[200] = 'CourseType::ITEMS';  // ITEMS
                      $ListOfTypes[201] = 'CourseType::CALENDER_ITEM';  // Calender Item
                       if (isset($ListOfTypes[$id])){

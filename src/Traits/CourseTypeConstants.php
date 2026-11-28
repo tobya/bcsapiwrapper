@@ -12,7 +12,7 @@
   |---------------------------------------------------------------
   |  ALL CHANGES TO THIS FILE WILL BE LOST WHEN NEXT GENERATED.
   |---------------------------------------------------------------
-  |  Generated on:   25th Oct 2026 15:45:54 
+  |  Generated on:   27th Nov 2026 06:36:24 
 
   |---------------------------------------------------------------
   */
@@ -54,6 +54,7 @@
       const EVENT = 130;
       const RESOURCES = 140;
       const KITCHEN = 142;
+      const COURSE_SESSION = 143;
       const ITEMS = 200;
       const CALENDER_ITEM = 201;
 
