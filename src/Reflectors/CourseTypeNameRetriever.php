@@ -15,7 +15,7 @@ namespace Bcsapi\Reflectors;
   |---------------------------------------------------------------
   |  ALL CHANGES TO THIS FILE WILL BE LOST WHEN NEXT GENERATED.
   |---------------------------------------------------------------
-  |  Generated on:   2026-12-05 08:15:06
+  |  Generated on:   2026-12-05 08:24:39
 
   |---------------------------------------------------------------
   */
@@ -64,9 +64,10 @@ namespace Bcsapi\Reflectors;
                      $ListOfTypes[self::COURSE_SESSION] = 'CourseType::COURSE_SESSION';  // Course Session
                      $ListOfTypes[self::ITEMS] = 'CourseType::ITEMS';  // ITEMS
                      $ListOfTypes[self::CALENDER_ITEM] = 'CourseType::CALENDER_ITEM';  // Calender Item
-                      if (isset($ListOfTypes[$id])){
+          
+            if (isset($ListOfTypes[$id])){
 
-          return $ListOfTypes[$id];
+                    return $ListOfTypes[$id];
             } else {
 
                 return $default;
