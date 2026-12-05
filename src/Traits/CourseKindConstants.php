@@ -12,7 +12,7 @@
   |---------------------------------------------------------------
   |  ALL CHANGES TO THIS FILE WILL BE LOST WHEN NEXT GENERATED.
   |---------------------------------------------------------------
-  |  Generated on:   26th Nov 2026 14:28:55 
+  |  Generated on:   5th Dec 2026 08:15:06 
 
   |---------------------------------------------------------------
   */
@@ -96,9 +96,11 @@
       const PM_PRACTICAL_COURSE_WITH_MEAL = 74;
       const AM_PRACTICAL_COURSE = 75;
       const PM_PRACTICAL_COURSE = 76;
+      const COURSE_SESSION = 77;
+      const STUDENT_POPUP = 78;
 
     //  Marker for Maximum CourseKind. 
-      const COURSEKIND_MAXIMUM = 77;
+      const COURSEKIND_MAXIMUM = 79;
 
     }
     

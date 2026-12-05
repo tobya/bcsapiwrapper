@@ -12,7 +12,7 @@
   |---------------------------------------------------------------
   |  ALL CHANGES TO THIS FILE WILL BE LOST WHEN NEXT GENERATED.
   |---------------------------------------------------------------
-  |  Generated on:   27th Nov 2026 06:36:24 
+  |  Generated on:   5th Dec 2026 08:15:06 
 
   |---------------------------------------------------------------
   */
@@ -34,6 +34,7 @@
       const GARDEN_TOUR = 120;
       const COTTAGE = 141;
       const SPECIAL_EVENT = 6;
+      const COURSE_SESSION = 143;
       const SLOW_FOOD_CLASS = 7;
       const CREDITACCOUNT = 8;
       const NOT_A_COURSE = 9;
@@ -54,7 +55,6 @@
       const EVENT = 130;
       const RESOURCES = 140;
       const KITCHEN = 142;
-      const COURSE_SESSION = 143;
       const ITEMS = 200;
       const CALENDER_ITEM = 201;
 
