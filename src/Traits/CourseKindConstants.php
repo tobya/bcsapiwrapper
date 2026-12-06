@@ -12,7 +12,7 @@
   |---------------------------------------------------------------
   |  ALL CHANGES TO THIS FILE WILL BE LOST WHEN NEXT GENERATED.
   |---------------------------------------------------------------
-  |  Generated on:   5th Dec 2026 08:15:06 
+  |  Generated on:   6th Dec 2026 21:23:35 
 
   |---------------------------------------------------------------
   */
@@ -22,85 +22,159 @@
   trait CourseKindConstants
   {
 
-      const SHORT = 1;
-      const KIND_12_WEEK = 2;
-      const AFTERNOON_DEMO = 3;
-      const LONG_COURSE = 4;
-      const FARM_COURSE = 5;
-      const PRIVATE_DEMO = 6;
-      const SPECIAL_EVENT = 7;
-      const SLOW_FOOD_CLASS = 8;
-      const CREDITACCOUNT = 9;
-      const NOT_A_COURSE = 10;
-      const RESERVED = 11;
-      const WELLNESS_COURSE = 12;
-      const NIGHT_CLASS = 13;
-      const XCURRICULAR = 14;
-      const EXTERNAL = 15;
-      const SLOW_FOOD_EVENT = 16;
-      const VIRTUAL = 17;
-      const V_COOKALONG = 18;
-      const STREAM_DEMO = 19;
-      const ONLINE_CLASS = 20;
-      const FIRESIDE_CHAT = 21;
-      const SUBSCRIPTION = 22;
-      const VOUCHER_COURSE = 23;
-      const WORKEXP = 24;
-      const NOTACOURSE = 25;
-      const ACCOUNTING_UNIT = 26;
-      const PERSON_LIST = 27;
-      const GARDEN_TOUR = 28;
-      const EVENT = 29;
-      const RESOURCES = 30;
-      const COTTAGE = 31;
-      const KITCHEN = 32;
-      const ITEMS = 33;
-      const CALENDER_ITEM = 34;
-      const ALL = 35;
-      const KIND_12_WEEK_JANUARY = 36;
-      const KIND_12_WEEK_APRIL = 37;
-      const KIND_12_WEEK_SEPTEMBER = 38;
-      const KIND_5_WEEK_COURSE = 39;
-      const KIND_6_WEEK_COURSE = 40;
-      const HALF_DAY_COURSE = 41;
-      const KIND_1_DAY_COURSE = 42;
-      const KIND_1_HALF_DAY_COURSE = 43;
-      const KIND_2_DAY_COURSE = 44;
-      const KIND_2_HALF_DAY_COURSE = 45;
-      const KIND_3_DAY_COURSE = 46;
-      const KIND_4_DAY_COURSE = 47;
-      const KIND_1_WEEK_COURSE = 48;
-      const HALF_DAY_FARM_COURSE = 49;
-      const KIND_1_DAY_FARM_COURSE = 50;
-      const KIND_1_HALF_DAY_FARM_COURSE = 51;
-      const KIND_2_DAY_FARM_COURSE = 52;
-      const KIND_2_HALF_DAY_FARM_COURSE = 53;
-      const KIND_3_DAY_FARM_COURSE = 54;
-      const KIND_4_DAY_FARM_COURSE = 55;
-      const KIND_1_WEEK_FARM_COURSE = 56;
-      const JUST_COOK_IT = 57;
-      const INTRODUCTORY_COURSE = 60;
-      const PRACTICAL = 61;
-      const DEMO_ONLY = 62;
-      const HOMESTEADING_COURSE = 63;
-      const AM_DEMO_COURSE = 64;
-      const PM_DEMO_COURSE = 65;
-      const AM_DEMO_COURSE_WITH_LUNCH = 66;
-      const PM_DEMO_COURSE_WITH_LUNCH = 67;
-      const STAFF_LIST = 68;
-      const X_CURRICULAR = 69;
-      const JUST_COOK_IT_MORNING = 70;
-      const JUST_COOK_IT_AFTERNOON = 71;
-      const KIDS_IN_THE_KITCHEN = 72;
-      const AM_PRACTICAL_COURSE_WITH_MEAL = 73;
-      const PM_PRACTICAL_COURSE_WITH_MEAL = 74;
-      const AM_PRACTICAL_COURSE = 75;
-      const PM_PRACTICAL_COURSE = 76;
-      const COURSE_SESSION = 77;
-      const STUDENT_POPUP = 78;
+
+		 const SHORT = 'Short' ;
+
+		 const KIND_12_WEEK = '12 Week' ;
+
+		 const AFTERNOON_DEMO = 'Afternoon Demo' ;
+
+		 const LONG_COURSE = 'Long Course' ;
+
+		 const FARM_COURSE = 'Farm Course' ;
+
+		 const PRIVATE_DEMO = 'Private Demo' ;
+
+		 const SPECIAL_EVENT = 'Special Event' ;
+
+		 const SLOW_FOOD_CLASS = 'Slow Food Class' ;
+
+		 const CREDITACCOUNT = 'CreditAccount' ;
+
+		 const NOT_A_COURSE = 'Not a Course' ;
+
+		 const RESERVED = 'Reserved ' ;
+
+		 const WELLNESS_COURSE = 'Wellness Course' ;
+
+		 const NIGHT_CLASS = 'Night Class' ;
+
+		 const XCURRICULAR = 'XCurricular' ;
+
+		 const EXTERNAL = 'External' ;
+
+		 const SLOW_FOOD_EVENT = 'Slow Food Event' ;
+
+		 const VIRTUAL = 'Virtual ' ;
+
+		 const V_COOKALONG = 'V Cookalong' ;
+
+		 const STREAM_DEMO = 'Stream Demo' ;
+
+		 const ONLINE_CLASS = 'Online Class' ;
+
+		 const FIRESIDE_CHAT = 'Fireside Chat' ;
+
+		 const SUBSCRIPTION = 'Subscription' ;
+
+		 const VOUCHER_COURSE = 'Voucher Course' ;
+
+		 const WORKEXP = 'WORKEXP' ;
+
+		 const NOTACOURSE = 'NOTACOURSE' ;
+
+		 const ACCOUNTING_UNIT = 'Accounting Unit' ;
+
+		 const PERSON_LIST = 'Person List' ;
+
+		 const GARDEN_TOUR = 'Garden Tour' ;
+
+		 const EVENT = 'Event' ;
+
+		 const RESOURCES = 'RESOURCES' ;
+
+		 const COTTAGE = 'Cottage' ;
+
+		 const KITCHEN = 'Kitchen' ;
+
+		 const ITEMS = 'ITEMS' ;
+
+		 const CALENDER_ITEM = 'Calender Item' ;
+
+		 const ALL = 'All' ;
+
+		 const KIND_12_WEEK_JANUARY = '12 Week January' ;
+
+		 const KIND_12_WEEK_APRIL = '12 Week April' ;
+
+		 const KIND_12_WEEK_SEPTEMBER = '12 Week September' ;
+
+		 const KIND_5_WEEK_COURSE = '5 Week Course' ;
+
+		 const KIND_6_WEEK_COURSE = '6 Week Course' ;
+
+		 const HALF_DAY_COURSE = '1/2 Day Course' ;
+
+		 const KIND_1_DAY_COURSE = '1 Day Course' ;
+
+		 const KIND_1_HALF_DAY_COURSE = '1 1/2 Day Course' ;
+
+		 const KIND_2_DAY_COURSE = '2 Day Course' ;
+
+		 const KIND_2_HALF_DAY_COURSE = '2 1/2 Day Course' ;
+
+		 const KIND_3_DAY_COURSE = '3 Day Course' ;
+
+		 const KIND_4_DAY_COURSE = '4 Day Course' ;
+
+		 const KIND_1_WEEK_COURSE = '1 Week Course' ;
+
+		 const HALF_DAY_FARM_COURSE = '1/2 Day Farm Course' ;
+
+		 const KIND_1_DAY_FARM_COURSE = '1 Day Farm Course' ;
+
+		 const KIND_1_HALF_DAY_FARM_COURSE = '1 1/2 Day Farm Course' ;
+
+		 const KIND_2_DAY_FARM_COURSE = '2 Day Farm Course' ;
+
+		 const KIND_2_HALF_DAY_FARM_COURSE = '2 1/2 Day Farm Course' ;
+
+		 const KIND_3_DAY_FARM_COURSE = '3 Day Farm Course' ;
+
+		 const KIND_4_DAY_FARM_COURSE = '4 Day Farm Course' ;
+
+		 const KIND_1_WEEK_FARM_COURSE = '1 Week Farm Course' ;
+
+		 const JUST_COOK_IT = 'Just Cook It' ;
+
+		 const INTRODUCTORY_COURSE = 'Introductory Course' ;
+
+		 const PRACTICAL = 'Practical' ;
+
+		 const DEMO_ONLY = 'Demo Only' ;
+
+		 const HOMESTEADING_COURSE = 'Homesteading Course' ;
+
+		 const AM_DEMO_COURSE = 'AM Demo Course' ;
+
+		 const PM_DEMO_COURSE = 'PM Demo Course' ;
+
+		 const AM_DEMO_COURSE_WITH_LUNCH = 'AM Demo Course with Lunch' ;
+
+		 const PM_DEMO_COURSE_WITH_LUNCH = 'PM Demo Course with Lunch' ;
+
+		 const STAFF_LIST = 'Staff List' ;
+
+		 const X_CURRICULAR = 'X-Curricular' ;
+
+		 const JUST_COOK_IT_MORNING = 'Just Cook It - Morning' ;
+
+		 const JUST_COOK_IT_AFTERNOON = 'Just Cook It - Afternoon' ;
+
+		 const KIDS_IN_THE_KITCHEN = 'Kids in the Kitchen' ;
+
+		 const AM_PRACTICAL_COURSE_WITH_MEAL = 'AM Practical Course with Meal' ;
+
+		 const PM_PRACTICAL_COURSE_WITH_MEAL = 'PM Practical Course with Meal' ;
+
+		 const AM_PRACTICAL_COURSE = 'AM Practical Course' ;
+
+		 const PM_PRACTICAL_COURSE = 'PM Practical Course' ;
+
+		 const STUDENT_POPUP = 'Student Popup' ;
 
     //  Marker for Maximum CourseKind. 
-      const COURSEKIND_MAXIMUM = 79;
+      const COURSEKIND_MAXIMUM = 78;
 
     }
     
