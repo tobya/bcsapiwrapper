@@ -49,7 +49,6 @@
 
 		 const NIGHT_CLASS = 'Night Class' ;
 
-		 const XCURRICULAR = 'XCurricular' ;
 
 		 const EXTERNAL = 'External' ;
 
