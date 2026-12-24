@@ -331,11 +331,21 @@ class Recipe extends BaseApi
     return '';
   }
 
-  public function WeekName($WeekString){
+  public function WeekName($WeekString,){
   
       @list($tmp,$WeekNo)  = explode('Week',$WeekString);
 
     return $WeekNo;
   }
+
+  public function RecipeList_from_ids( iterable $recipe_id_list ) {
+
+        $apipath = '/{apikey}/recipelist/recipeidlist/{recipeidlist}';
+        $fields = ['{recipeidlist}' => collect($recipe_id_list)->join(',')];
+
+        return $this->CallAPI($apipath, $fields);
+  }
+
+
 }
 
