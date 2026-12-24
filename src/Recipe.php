@@ -356,8 +356,8 @@ class Recipe extends BaseApi
      * @param $MetaBookingID
      * @return string
      */
-    public  function RecipeDocumentURL(String $VersionIDGUID, String $doctype = 'html',  String $MetaBookingID = '000', ?String $Title = null,) {
-      $endRoute = $this->Replacer("/recipe/$doctype/$MetaBookingID/" . $VersionIDGUID .'/recipe',
+    public  function RecipeDocumentURL(String $VersionIDGUID, String $doctype = 'html',  String $MetaBookingID = '000', ?String $Title =  'Recipe',) {
+      $endRoute = $this->Replacer("/recipe/$doctype/$MetaBookingID/" . $VersionIDGUID .'/' . $Title ,
               [
                 '{VersionIDGUID}' => $VersionIDGUID,
                 '{doctype}' => $doctype,
