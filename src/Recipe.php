@@ -23,12 +23,12 @@ class Recipe extends BaseApi
    const PATHINDEX_12_DEMO = 7;
 
 
-    public function CourseBooklets($CourseID, $Week = '-1')
+    public function CourseBooklets($CourseID, $Week = '-1',)
     {
         return array('error' => 'CourseBooklets method no longer valid', 'status' => 501);
     }
 
-    public function BookletsByPath($PathID, $Week = '-1')
+    public function BookletsByPath($PathID, $Week = '-1',)
     {
 
 
@@ -44,21 +44,21 @@ class Recipe extends BaseApi
 
     }
 
-    public function RecipeSearch($SearchString)
+    public function RecipeSearch($SearchString,)
     {
         $apipath = '/{apikey}/search/paths/{searchstring}';
         $APIFields = ['{searchstring}' => $SearchString];
         return $this->CallAPI($apipath, $APIFields);
     }
 
-    public function RecipeSearchAll($SearchString)
+    public function RecipeSearchAll($SearchString,)
     {
         $apipath = '/{apikey}/search/{searchstring}';
         $APIFields = ['{searchstring}' => $SearchString];
         return $this->CallAPI($apipath, $APIFields);
     }
 
-    public function RecipeSearchwithImages($SearchString)
+    public function RecipeSearchwithImages($SearchString,)
     {
         $apipath = '/{apikey}/search/paths/{searchstring}';
         $APIFields = ['{searchstring}' => $SearchString];
@@ -80,7 +80,7 @@ class Recipe extends BaseApi
         return $RecipeList;
     }
 
-    public function RecipeList_Images($RecipeIDList)
+    public function RecipeList_Images($RecipeIDList,)
     {
         $apipath = '/{apikey}/images/lists/{recipeidlist}';
         $APIFields = ['{recipeidlist}' => $RecipeIDList];
@@ -88,21 +88,21 @@ class Recipe extends BaseApi
         return $RecipeImageList;
     }
 
-    public function RecipeLists_ForCourseSelection($Year, $CourseType)
+    public function RecipeLists_ForCourseSelection($Year, $CourseType,)
     {
         $apipath = "/{apikey}/lists/preset/listforcourseselection/{courseyear}/{coursetype}";
         $APIFields = ['{coursetype}' => $CourseType, '{courseyear}' => $Year];
         return $this->CallAPI($apipath, $APIFields);
     }
 
-    public function RecipeLists_SearchForCourseSelection($Year, $CourseType, $SearchString)
+    public function RecipeLists_SearchForCourseSelection($Year, $CourseType, $SearchString,)
     {
         $apipath = "/{apikey}/lists/preset/listforcourseselection/{courseyear}/{coursetype}/{searchstring}";
         $APIFields = ['{coursetype}' => $CourseType, '{courseyear}' => $Year, '{searchstring}' => $SearchString];
         return $this->CallAPI($apipath, $APIFields);
     }
 
-    public function RecipeSearch_ForStudent($SearchString, $MetaBookingID)
+    public function RecipeSearch_ForStudent($SearchString, $MetaBookingID,)
     {
 
         $apipath = '/{apikey}/search/forstudent/{metabookingid}/{searchstring}';
@@ -112,14 +112,14 @@ class Recipe extends BaseApi
         return $this->CallAPI($apipath, $APIFields);
     }
 
-    public function RecipeInfo($RecipeGUID, $MetaBookingID = '000')
+    public function RecipeInfo($RecipeGUID, $MetaBookingID = '000',)
     {
         $apipath = '/{apikey}/recipe/infowithurls/{recipeguid}/{metabookingid}';
         $fields = ['{recipeguid}' => $RecipeGUID, '{metabookingid}' => $MetaBookingID];
         return $this->CallAPI($apipath, $fields);
     }
 
-    public function RecipeInfowithImages($RecipeGUID, $MetaBookingID = '000')
+    public function RecipeInfowithImages($RecipeGUID, $MetaBookingID = '000',)
     {
         $RecipeInfo = $this->RecipeInfo($RecipeGUID, $MetaBookingID);
         $apipath = '/{apikey}/images/list/{recipeid}';
@@ -129,7 +129,7 @@ class Recipe extends BaseApi
         return $RecipeInfo;
     }
 
-    public function UpdateList($ListID, $Updates)
+    public function UpdateList($ListID, $Updates,)
     {
         $apipath = '/{apikey}/lists/{listid}/set';
         $fields = ['{listid}' => $ListID];
@@ -140,7 +140,7 @@ class Recipe extends BaseApi
 
     }
 
-    public function PathInfoByPath($Path)
+    public function PathInfoByPath($Path,)
     {
         $apipath = '/{apikey}/lists/searchone/{listsearch}';
         $fields = ['{listsearch}' => $Path];
@@ -148,7 +148,7 @@ class Recipe extends BaseApi
         return $this->CallAPI($apipath, $fields);
     }
 
-    public function PathsByPath($Path)
+    public function PathsByPath($Path,)
     {
         // if path empty replace with path that will not match.
         // ideally no network call would be made at all.
@@ -161,7 +161,7 @@ class Recipe extends BaseApi
         return $this->CallAPI($apipath, $fields);
     }
 
-    public function PathsByCourse($CourseInfo, $Week, $Day, $AMPM)
+    public function PathsByCourse($CourseInfo, $Week, $Day, $AMPM,)
     {
         $path = $this->CourseRecipePath($CourseInfo, $Week, $Day, $AMPM);
 
@@ -172,7 +172,7 @@ class Recipe extends BaseApi
         return json_encode([]);
     }
 
-    public function PathByPathID($PathID)
+    public function PathByPathID($PathID,)
     {
         $apipath = '/{apikey}/lists/{listid}/full';
         $fields = ['{listid}' => $PathID];
@@ -187,7 +187,7 @@ class Recipe extends BaseApi
    * @param $Recursive
    * @return array|mixed|object|\Psr\Http\Message\StreamInterface
    */
-    public function RecipeList($PathID, $Recursive = false){
+    public function RecipeList($PathID, $Recursive = false,){
       if (!$Recursive){
           return $this->PathByPathID($PathID);
       } else {
@@ -202,7 +202,7 @@ class Recipe extends BaseApi
 //------------------------------------------------------------------------------------------
 
 
-    function CourseRecipePath($CourseInfo, $Week, $Day, $AMPM)
+    function CourseRecipePath($CourseInfo, $Week, $Day, $AMPM,)
     {
 
         if ($CourseInfo['CourseType'] == 1 || $CourseInfo['CourseType'] == 3) { // 12 week / long
@@ -221,7 +221,7 @@ class Recipe extends BaseApi
      * @param $Path
      * @return object
      */
-    public function BrowsePath($Path)
+    public function BrowsePath($Path,)
     {
         $Browse = $this->PathsByPath($Path);
 
@@ -263,7 +263,7 @@ class Recipe extends BaseApi
         return $Paths;
     }
 
-    public function BookletInfo($BookletGUID){
+    public function BookletInfo($BookletGUID,){
         $apipath = '/{apikey}/booklet/{bookletguid}/info';
         $fields = ['{bookletguid}' => $BookletGUID];
 
@@ -271,7 +271,7 @@ class Recipe extends BaseApi
     }
 
 
-    public function BrowseZenPath($ZenPath)
+    public function BrowseZenPath($ZenPath,)
     {
 
       $RecipePath = $this->getListPath($ZenPath);
@@ -285,7 +285,7 @@ class Recipe extends BaseApi
    * @param $ZenLink
    * @return string
    */
-    public function getListPath($ZenLink){
+    public function getListPath($ZenLink,){
 
     $ZenLink =    trim($ZenLink, '/');
     @list($Year,$Course,$Week,$Date,$tmp) = explode('/', $ZenLink);
@@ -310,7 +310,7 @@ class Recipe extends BaseApi
    * @param $CourseNameString
    * @return string
    */
-  public function MonthName($CourseNameString){
+  public function MonthName($CourseNameString,){
 
     if (strpos($CourseNameString, 'Jan') != false){
       return 'January';
