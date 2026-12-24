@@ -350,9 +350,8 @@ class Recipe extends BaseApi
 
     /**
      * This method returns the correct Document URL for specific doctypes.
-     * Also replaces host with a more viewer friendly host if desired.
-     * @param $doctype
      * @param $VersionIDGUID
+     * @param $doctype
      * @param $Title
      * @param $MetaBookingID
      * @return string
