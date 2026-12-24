@@ -332,7 +332,7 @@ class Recipe extends BaseApi
   }
 
   public function WeekName($WeekString,){
-  
+
       @list($tmp,$WeekNo)  = explode('Week',$WeekString);
 
     return $WeekNo;
@@ -345,6 +345,27 @@ class Recipe extends BaseApi
 
         return $this->CallAPI($apipath, $fields);
   }
+
+
+
+    /**
+     * This method returns the correct Document URL for specific doctypes.
+     * Also replaces host with a more viewer friendly host if desired.
+     * @param $doctype
+     * @param $VersionIDGUID
+     * @param $Title
+     * @param $MetaBookingID
+     * @return string
+     */
+    public  function RecipeDocumentURL(String $VersionIDGUID, String $doctype = 'html',  String $MetaBookingID = '000', ?String $Title = null,) {
+      $endRoute = $this->Replacer("/recipe/$doctype/$MetaBookingID/" . $VersionIDGUID .'/recipe',
+              [
+                '{VersionIDGUID}' => $VersionIDGUID,
+                '{doctype}' => $doctype,
+                'MetaBookingID' => $MetaBookingID,
+              ] );
+        return $this->BuildURLString($endRoute);
+    }
 
 
 }
