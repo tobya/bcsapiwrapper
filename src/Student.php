@@ -141,4 +141,12 @@ class Student extends ApiV4
 
         return $this->CallAPI($APIPath, [], $stripeIntentPostData);
     }
+
+    public function AuditRecipeView($individual_id, $recipe_version_id )
+    {
+        $APIPath =   '/{apikey}/audit/recipe/request/{individualid}/{recipeversionid}';
+        $APIFields = ['{individualid}' => $individual_id, '{recipeversionid}' => $recipe_version_id];
+
+        return $this->CallAPI($APIPath, $APIFields);
+    }
 }
