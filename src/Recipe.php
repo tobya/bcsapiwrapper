@@ -343,6 +343,12 @@ class Recipe extends BaseApi
         $apipath = '/{apikey}/recipelist/recipeidlist/{recipeidlist}';
         $fields = ['{recipeidlist}' => collect($recipe_id_list)->join(',')];
 
+        // if 0 items, skip call.
+        if ( count($recipe_id_list) === 0 ){
+          return (object) ['recipes_count' => 0, 'recipes' => []];
+        }
+
+
         return $this->CallAPI($apipath, $fields);
   }
 
